@@ -1,6 +1,6 @@
 {
-  "version": "2027.01.01.1",
-  "tag": "v2027.01.01.1",
+  "version": "2027.01.01.2",
+  "tag": "v2027.01.01.2",
   "repository": "https://github.com/datumwell/datumwell-skills",
   "skills": [
     "paper-search",
