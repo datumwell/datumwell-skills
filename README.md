@@ -1,6 +1,6 @@
 # Datumwell Research Skills
 
-Two portable Agent skills behind [Datumwell Community](https://www.datumwell.io/community/?type=papers): discover interesting topics in the latest frontier AI papers, then read the full-text evidence.
+[Datumwell](https://datumwell.io) offers two portable Agent skills for AI research. Use Paper Search to find recent papers and Paper Reader to check their claims against the full text.
 
 | Skill | Purpose | Entry point |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Two portable Agent skills behind [Datumwell Community](https://www.datumwell.io/
 
 ## Download and install
 
-Get individual ZIP files or the combined bundle from [GitHub Releases](https://github.com/datumwell/datumwell-skills/releases/latest) or [Datumwell](https://www.datumwell.io/community/?type=papers#research-skills). Verify downloads using SHA256SUMS.
+Get individual ZIP files or the combined bundle from [GitHub Releases](https://github.com/datumwell/datumwell-skills/releases/latest). Verify downloads using SHA256SUMS.
 
 For Codex, unzip and place the `paper-search` and/or `paper-reader` folders directly in `~/.codex/skills/` (or `$CODEX_HOME/skills/`). Each folder must contain its own SKILL.md. Other compatible Agents use their documented skills directory.
 
